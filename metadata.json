@@ -1,0 +1,6 @@
+{
+  "name": "ThreatLens",
+  "description": "AI-powered cybersecurity intelligence platform with real-time security news, CVE tracking, threat monitoring, and a Gemini AI analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

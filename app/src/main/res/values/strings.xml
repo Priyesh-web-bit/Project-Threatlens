@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">ThreatLens</string>
+    <string name="app_tagline">AI-Powered Cyber Intelligence</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_cves">CVEs</string>
+    <string name="nav_news">News</string>
+    <string name="nav_analyst">Analyst</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Command Center</string>
+    <string name="dashboard_live_badge">LIVE FEEDS</string>
+    <string name="dashboard_cached_badge">OFFLINE CACHE</string>
+    <string name="dashboard_syncing_badge">SYNCING</string>
+    <string name="dashboard_threat_index">Threat Index</string>
+    <string name="dashboard_velocity_title">14-Day Exploitation Velocity</string>
+    <string name="dashboard_severity_title">Severity Breakdown</string>
+    <string name="dashboard_top_cves">Priority Exploits</string>
+    <string name="dashboard_latest_news">Latest Security Briefs</string>
+    <string name="dashboard_view_all">View all</string>
+    <string name="kpi_critical">Critical</string>
+    <string name="kpi_kev">Active KEV</string>
+    <string name="kpi_advisories">Advisories</string>
+    <string name="kpi_watchlist">Watchlist</string>
+
+    <!-- CVEs -->
+    <string name="cve_screen_title">CVE Tracker</string>
+    <string name="cve_search_hint">Search CVE ID, vendor, product…</string>
+    <string name="cve_empty_title">No vulnerabilities match</string>
+    <string name="cve_empty_subtitle">Try clearing filters or refresh to pull live NVD and CISA KEV feeds.</string>
+    <string name="cve_detail_title">Vulnerability Brief</string>
+    <string name="cve_analyze_ai">Analyze with AI</string>
+    <string name="cve_open_reference">Open Advisory</string>
+    <string name="cve_watchlist_add">Track</string>
+    <string name="cve_watchlist_remove">Tracking</string>
+    <string name="cve_kev_label">KNOWN EXPLOITED</string>
+    <string name="cve_ransomware_label">RANSOMWARE LINKED</string>
+    <string name="cve_remediation_action">Required Action</string>
+    <string name="cve_due_date">CISA Patch Due</string>
+    <string name="cve_description_header">Technical Summary</string>
+    <string name="cve_references_header">Advisory References</string>
+
+    <!-- News -->
+    <string name="news_screen_title">Security News</string>
+    <string name="news_search_hint">Search headlines, threats, sources…</string>
+    <string name="news_empty_title">No articles loaded</string>
+    <string name="news_empty_subtitle">Pull down to refresh live RSS advisories from CISA, The Hacker News, BleepingComputer, and Krebs on Security.</string>
+    <string name="news_open_article">Read Full Article</string>
+    <string name="news_ask_analyst">Ask AI Analyst</string>
+
+    <!-- AI Analyst -->
+    <string name="analyst_title">Gemini AI Analyst</string>
+    <string name="analyst_subtitle">Vulnerability Triage &amp; Defense</string>
+    <string name="analyst_firebase_notice">Sample Preview Mode: Live Gemini AI analysis requires enabling Firebase AI Logic. Responses below are clearly labeled local sample analyses.</string>
+    <string name="analyst_input_hint">Ask about a CVE, attack vector, or defense…</string>
+    <string name="analyst_clear_chat">Clear chat</string>
+    <string name="analyst_welcome_title">ThreatLens Analyst Ready</string>
+    <string name="analyst_welcome_body">Select any CVE or news brief to inspect, or tap a prompt below to generate a structured vulnerability breakdown and remediation plan.</string>
+    <string name="analyst_analyzing_context">Focused Context</string>
+    <string name="analyst_sample_badge">SAMPLE PREVIEW • FIREBASE REQUIRED FOR LIVE GEMINI</string>
+
+    <!-- Actions & Accessibility -->
+    <string name="action_refresh">Refresh live intelligence</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_share">Share intelligence brief</string>
+    <string name="action_send">Send message</string>
+    <string name="action_bookmark">Toggle bookmark</string>
+    <string name="action_clear">Clear input</string>
+    <string name="cd_hero_radar">Cybersecurity radar monitoring graphic</string>
+    <string name="cd_analyst_orb">AI analyst crystalline core emblem</string>
+</resources>
